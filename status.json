@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "peace": false,
   "conflicts": {
     "major_wars": 9,
@@ -8,5 +8,5 @@
     "skirmishes": 13
   },
   "total": 49,
-  "day_counter": 29676
+  "day_counter": 29677
 }
